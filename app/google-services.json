@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "812691620933",
+    "firebase_url": "https://fir-crud-57d33-default-rtdb.firebaseio.com",
+    "project_id": "fir-crud-57d33",
+    "storage_bucket": "fir-crud-57d33.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:812691620933:android:6d304ffdb3d73b3e7ecf2c",
+        "android_client_info": {
+          "package_name": "com.example.biodata"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "812691620933-6d209578mbo9vr12t1r4gjgiv9db4129.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.biodata",
+            "certificate_hash": "c5f6dc55cc1af8dd2e3d8baa319f2b5552d04724"
+          }
+        },
+        {
+          "client_id": "812691620933-p2o0ttf7qvtuant1opldtbifpvlh9l82.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCr7JoIVkRRozxMkIsCYa6f3sln0lO3Icw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "812691620933-p2o0ttf7qvtuant1opldtbifpvlh9l82.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
